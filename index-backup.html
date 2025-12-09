@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Hot Bread All Day</title>
+  <link rel="stylesheet" href="styles-backup.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chela+One&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <a href="#hero">
+      <img src="images/logo.jpg" alt="Fresh Hot Bread Logo">
+    </a>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  
+  <div class="cart-icon-wrapper">
+    <img src="images/cart.svg" alt="Shopping Cart" id="cart-toggle" class="cart-icon">
+    <span class="cart-dot" id="cart-dot"></span>
+  </div>
+</nav>
+
+<!-- Mini Cart -->
+<div id="mini-cart">
+  <h4>Your Order</h4>
+  <ul id="cart-items"></ul>
+  <p class="cart-empty">Your cart is empty.</p>
+ <p class="cart-total-row">
+    Total: $<span id="cart-total">0.00</span>
+  </p>
+  <!-- ADD THIS BUTTON HERE: -->
+  <button class="continue-payment-btn">Continue to Payment</button>
+</div>
+
+<!-- PAGE 1 - Hero + Mission with Split Screen Background -->
+<div class="page-one">
+  <div class="page-one-left">
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="hero-title-row" style="display: flex; align-items: center; gap: 20px; flex-wrap: nowrap;">
+          <div class="circular-title" style="width: 280px; flex-shrink: 0;">
+            <svg viewBox="0 0 400 300" style="width: 100%; height: auto; overflow: visible;">
+              <defs>
+                <path id="top-curve" d="M 40,120 Q 200,20 360,120" fill="transparent"/>
+                <path id="bottom-curve" d="M 40,200 Q 200,280 360,200" fill="transparent"/>
+              </defs>
+              
+              <text style="font-family: Poppins, sans-serif; font-weight: 800; fill: #6b9ac4; font-size: 36px;">
+                <textPath href="#top-curve" startOffset="50%" text-anchor="middle">
+                  FRESH HOT
+                </textPath>
+              </text>
+              
+              <text x="200" y="170" text-anchor="middle" style="font-family: Poppins, sans-serif; font-weight: 800; fill: #960909; font-size: 52px;">
+                BREAD
+              </text>
+              
+              <text style="font-family: Poppins, sans-serif; font-weight: 800; fill: #6b9ac4; font-size: 32px;">
+                <textPath href="#bottom-curve" startOffset="50%" text-anchor="middle">
+                  ALL DAY
+                </textPath>
+              </text>
+            </svg>
+          </div>
+          <div style="position: relative; width: 120px; height: 120px; flex-shrink: 0;">
+            <div style="position: absolute; inset: 0; border-radius: 50%; border: 4px solid #960909;"></div>
+            <div style="position: absolute; inset: 6px; border-radius: 50%; border: 3px solid #6b9ac4;"></div>
+            <div style="position: absolute; inset: 14px; border-radius: 50%; border: 4px solid #960909;"></div>
+            <div style="position: absolute; inset: 22px; border-radius: 50%; border: 2px dashed #6b9ac4;"></div>
+            <img src="images/bread 1.jpg" alt="Fresh Bread" style="position: absolute; inset: 28px; width: calc(100% - 56px); height: calc(100% - 56px); object-fit: cover; border-radius: 50%; box-shadow: 0 8px 25px rgba(0,0,0,0.2);">
+          </div>
+        </div>
+        <div class="love-banner"><p>Made daily with love and the finest ingredients</p>
+        </div>
+        <a href="#menu" class="cta-button">See Our Menu</a>
+      </div>
+    </section>
+
+    <!-- Mission Sections -->
+    <section class="mission-container">
+      <div class="mission-text">
+        <h2>Visit Our Store</h2>
+        <p>
+          Experience the warm, welcoming atmosphere of Fresh Hot Bread All Day. 
+          Our storefront is designed with you in mind, offering a cozy space to 
+          browse our freshly baked selections and pick up your order. 
+          Every visit is an opportunity to connect with our community and taste 
+          the authentic flavors that have made our bakery a local favorite. 
+          We look forward to seeing you soon!
+        </p>
+      </div>
+    </section>
+
+    <section class="mission-container">
+      <div class="mission-text">
+        <h2>Our Mission</h2>
+        <p>
+          At Fresh Hot Bread All Day, our mission is simple: deliver warm, 
+          handcrafted Señorita Bread made fresh every single day. 
+          We believe in quality you can taste — from the soft, buttery texture 
+          to the comforting sweetness that brings people together. 
+          We're committed to keeping tradition alive, supporting our community, 
+          and sharing the joy that only fresh-baked bread can bring.
+        </p>
+      </div>
+    </section>
+
+   <section class="mission-container">
+      <div class="mission-text">
+        <p>
+          Every loaf is a testament to our commitment to excellence. We use only 
+          the finest ingredients, carefully selected for their quality and taste. 
+          Our bakers wake up early every morning to ensure that each piece of 
+          Señorita Bread is perfect. From the first bite, you'll taste the 
+          difference that dedication and passion make in every creation we offer.
+        </p>
+      </div>
+    </section>
+    <div style="text-align: center; margin: 40px 20px 40px 40px;">
+      <a href="#menu" class="cta-button">Order Now</a>
+    </div>
+    <div class="special-day-card">
+  <img src="images/bread 4.jpg" alt="Special of the Day">
+  <div class="special-day-text">
+    <h4>Special of the Day</h4>
+    <p>Fresh Señorita Bread - 20% Off!</p>
+  </div>
+</div>
+  </div>
+<!-- Middle Column - Image Cards -->
+<!-- Middle Column - Image Cards -->
+<div class="page-one-middle">
+  <div class="image-card">
+    <img src="images/hq720.jpg" alt="Fresh Baked">
+    <h3>Baked Fresh Daily</h3>
+    <p>Every morning our bakers start early to bring you the freshest bread possible.</p>
+  </div>
+  
+  <div class="floating-quote quote-right">
+    <p>"I've tried Señorita bread from a lot of places, but this bread beats them all!"</p>
+    <span>— Maria S.</span>
+  </div>
+  
+  <div class="image-card">
+    <img src="images/download (1).jpg" alt="Quality Ingredients">
+    <h3>Quality Ingredients</h3>
+    <p>We use only the finest ingredients for that perfect taste and texture.</p>
+  </div>
+  
+  <div class="floating-quote quote-left">
+    <p>"The quality, texture, and flavor are unmatched. Every bite is fresh and perfectly baked!"</p>
+    <span>— James R.</span>
+  </div>
+  
+  <div class="image-card">
+    <img src="images/bread w logo.jpg" alt="Made with Love">
+    <h3>Made with Love</h3>
+    <p>Each loaf is handcrafted with care and passion for our community.</p>
+  </div>
+</div>
+  <!-- Right Side Background Image -->
+  <div class="page-one-right"></div>
+
+</div>
+<!-- PAGE 2+ - Full Width Content Sections -->
+<div class="page-content">
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <div class="menu-card">
+      <h2>Our Señorita Bread Menu</h2>
+      <div class="products">
+        <div class="product-card">
+          <div class="product-media">
+            <img src="images/bread 4.jpg" alt="Señorita Bread">
+            <span class="price-badge">$<span id="selected-price">45</span></span>
+          </div>
+
+          <div class="product-details">
+            <h3>Señorita Bread <span class="badge">Best Seller</span></h3>
+            <p class="product-desc">Soft, slightly sweet Señorita loaves baked fresh daily. Perfect for parties, gifts, or a comforting snack.</p>
+
+            <div class="quantity-group">
+              <label for="quantity">Select Quantity</label>
+              <select id="quantity" class="quantity-select">
+                <option value="45">50 pieces - $45</option>
+                <option value="36">40 pieces - $36</option>
+                <option value="27">30 pieces - $27</option>
+                <option value="22.5">25 pieces - $22.50</option>
+                <option value="18">20 pieces - $18</option>
+                <option value="13.5">15 pieces - $13.50</option>
+                <option value="9">10 pieces - $9</option>
+                <option value="4.5">5 pieces - $4.50</option>
+              </select>
+            </div>
+
+            <div class="product-actions">
+              <button class="add-to-cart">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Testimonials -->
+  <section id="testimonials" class="testimonials-section">
+    <div class="section-title-card">
+      <h2>What Our Customers Say</h2>
+      <p>Real reviews from real bread lovers who can't get enough of our fresh Señorita Bread!</p>
+    </div>
+    
+    <div class="testimonials">
+      <div class="testimonial-card">
+        <span class="rating">★★★★★</span>
+        <p>"The Señorita Bread is incredible — warm and perfectly sweet. Our family loves it!"</p>
+        <span class="by">— Maria G.</span>
+      </div>
+
+      <div class="testimonial-card">
+        <span class="rating">★★★★★</span>
+        <p>"Always fresh. I order for every gathering now. Fast pickup and friendly staff."</p>
+        <span class="by">— Jamal R.</span>
+      </div>
+
+      <div class="testimonial-card">
+        <span class="rating">★★★★★</span>
+        <p>"Amazing flavor and great value. Highly recommend the 50-piece for parties."</p>
+        <span class="by">— Priya K.</span>
+      </div>
+    </div>
+  </section>
+
+ <!-- Gallery -->
+  <section id="gallery" class="gallery-section">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/bread 1.jpg" alt="Bread 1">
+      </div>
+      <div class="gallery-item">
+        <img src="images/bread 2.jpg" alt="Bread 2">
+      </div>
+      <div class="gallery-item">
+        <img src="images/bread 3.jpg" alt="Bread 3">
+      </div>
+      <div class="gallery-item">
+        <img src="images/bread 4.jpg" alt="Bread 4">
+      </div>
+    </div>
+  </section>
+  <!-- FAQ -->
+  <section id="faq" class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Do you take large orders for events?</summary>
+        <p>Yes — we accommodate large orders. Contact us in advance for custom quantities and pickup arrangements.</p>
+      </details>
+
+      <details>
+        <summary>Do you offer delivery?</summary>
+        <p>Currently we offer pickup only. We can recommend local delivery services if needed.</p>
+      </details>
+
+      <details>
+        <summary>Can I request custom packaging for gifts?</summary>
+        <p>Absolutely — let us know at the time of order and we will prepare a nice gift-ready package.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+     <p>We'd love to hear from you! Reach out for orders, questions, or just to say hello.</p>
+    <div class="contact-container">
+      <div class="contact-box">
+        <h3>Phone</h3>
+        <p>(209) 555-1234</p>
+      </div>
+
+      <div class="contact-box">
+        <h3>Email</h3>
+        <p>freshhotbread@gmail.com</p>
+      </div>
+
+      <div class="contact-box">
+        <h3>Location</h3>
+        <p>Stockton, CA<br>Pickup Only</p>
+      </div>
+
+      <div class="contact-box">
+        <h3>Hours</h3>
+        <p>Mon–Sat: 10AM–6PM<br>Sun: Closed</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-content">
+    <div class="footer-header">
+      <img src="images/logo.jpg" alt="Fresh Hot Bread Logo" class="footer-logo">
+      <h3>Fresh Hot Bread All Day</h3>
+    </div>
+    <p>Warm • Sweet • Made Fresh Daily</p>
+
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook">📘</a>
+      <a href="#" aria-label="Instagram">📸</a>
+      <a href="#" aria-label="TikTok">🎵</a>
+    </div>
+
+    <p class="footer-copy">
+      © 2025 Fresh Hot Bread All Day – All Rights Reserved
+    </p>
+  </div>
+</footer>
+</div>
+
+<script src="main-backup.js"></script>
+</body>
+</html>
